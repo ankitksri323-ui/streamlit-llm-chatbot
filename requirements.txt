@@ -1,4 +1,12 @@
 streamlit==1.40.0
 openai==1.58.1
 python-dotenv==1.0.1
+groq
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+faiss-cpu
+pypdf
+sentence-transformers
 

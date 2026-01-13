@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  chatbot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: my-chatbot
+    ports:
+      - "8501:8501"
+    environment:
+      # Load GROQ_API_KEY from .env file
+      - GROQ_API_KEY=${GROQ_API_KEY}
+    volumes:
+      # Persist database across container restarts
+      - ./data:/app/data
+    env_file:
+      - .env
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import streamlit; streamlit.version"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 5s
