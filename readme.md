@@ -36,4 +36,4 @@ A full-stack, containerized AI Assistant capable of **Retrieval-Augmented Genera
 ├── Dockerfile           # Docker image configuration
 ├── docker-compose.yml   # Orchestration for the container
 ├── requirements.txt     # Python dependencies
-└── .env                 # API Keys (Not tracked in Git)
+└── .env                 
